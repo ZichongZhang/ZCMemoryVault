@@ -1,5 +1,9 @@
 .obsidian/workspace.json
 
+# Python cache
+__pycache__/
+*.pyc
+
 # OS cruft
 Thumbs.db
 Desktop.ini
